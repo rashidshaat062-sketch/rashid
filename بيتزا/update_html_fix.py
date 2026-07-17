@@ -1,0 +1,13 @@
+from pathlib import Path
+p = Path('g.HTML')
+text = p.read_text(encoding='utf-8')
+text = text.replace('src="صورو بيتزا/pizza.svg"', 'src="صورو%20بيتزا/pizza.svg"')
+text = text.replace('<div class="pizza-emoji">🍕</div>', '<div class="pizza-emoji"><img src="صورو%20بيتزا/Screenshot_3.png" alt="مارغريتا" class="pizza-emoji-img"></div>')
+text = text.replace('<div class="pizza-emoji"><img src="صورو بيتزا/pizza.svg" alt="بيتزا" class="pizza-emoji-img"></div>', '<div class="pizza-emoji"><img src="صورو%20بيتزا/Screenshot_1.png" alt="بيبروني" class="pizza-emoji-img"></div>')
+text = text.replace('<div class="pizza-emoji"><img src="صورو%20بيتزا/pizza.svg" alt="بيتزا" class="pizza-emoji-img"></div>', '<div class="pizza-emoji"><img src="صورو%20بيتزا/Screenshot_4.png" alt="دجاج باربكيو" class="pizza-emoji-img"></div>')
+text = text.replace('<div class="pizza-emoji"><img src="صورو%20بيتزا/pizza.svg" alt="بيتزا" class="pizza-emoji-img"></div>', '<div class="pizza-emoji"><img src="صورو%20بيتزا/Screenshot_2.png" alt="خضار مشوي" class="pizza-emoji-img"></div>')
+text = text.replace('<div class="pizza-emoji"><img src="صورو%20بيتزا/pizza.svg" alt="بيتزا" class="pizza-emoji-img"></div>', '<div class="pizza-emoji"><img src="صورو%20بيتزا/Screenshot_5.png" alt="سوبر مكس" class="pizza-emoji-img"></div>')
+text = text.replace('<div class="pizza-emoji"><img src="صورو%20بيتزا/pizza.svg" alt="بيتزا" class="pizza-emoji-img"></div>', '<div class="pizza-emoji"><img src="صورو%20بيتزا/Screenshot_6.png" alt="سبايسي" class="pizza-emoji-img"></div>')
+print('Done replacements')
+p.write_text(text, encoding='utf-8')
+print('Updated g.HTML:', p.resolve())

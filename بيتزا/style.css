@@ -1,0 +1,474 @@
+:root {
+  --primary: #ff6b00;
+  --secondary: #1f1f1f;
+  --bg: #fffaf4;
+  --text: #222;
+  --muted: #6a6a6a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.hero {
+  background: linear-gradient(135deg, #111, #2d1400);
+  color: white;
+  padding: 20px 8% 60px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.brand {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 107, 0, 0.2);
+  color: #ffcf99;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin: 10px 0;
+}
+
+.hero-text p {
+  max-width: 560px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.btn-main {
+  background: var(--primary);
+  color: white;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  box-shadow: 0 12px 25px rgba(255, 107, 0, 0.3);
+}
+
+.btn-main:hover,
+.btn-main:focus {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 18px 30px rgba(255, 107, 0, 0.4);
+  background: #ff7d29;
+}
+
+.btn-main:active {
+  transform: translateY(0) scale(0.99);
+  box-shadow: 0 10px 18px rgba(255, 107, 0, 0.25);
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-visual {
+  width: min(100%, 330px);
+  aspect-ratio: 1;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ffedd8, #ffd28f);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.pizza-plate {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: #ffb347;
+  display: grid;
+  place-items: center;
+  border: 12px solid #ff8c00;
+}
+
+.pizza-slice {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  background: #fff3d0;
+  border-radius: 50% 0 50% 0;
+  transform-origin: center;
+}
+
+.pizza-slice:nth-child(2) {
+  transform: rotate(90deg);
+}
+
+.pizza-slice:nth-child(3) {
+  transform: rotate(180deg);
+}
+
+.pizza-slice:nth-child(4) {
+  transform: rotate(270deg);
+}
+
+.pizza-plate-img {
+  width: 70%;
+  height: auto;
+  z-index: 2;
+  display: block;
+}
+
+.pizza-emoji img {
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.features,
+.menu-section,
+.about-section,
+.footer {
+  padding: 60px 8%;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature-card,
+.pizza-card,
+.about-box {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pizza-emoji {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 180px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #ffe3b3, #ffb347);
+  font-size: 4rem;
+  margin-bottom: 10px;
+}
+
+.pizza-label {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.hero {
+  animation: fadeInDown 0.9s ease both;
+}
+
+.hero-content {
+  animation: fadeInUp 0.9s 0.2s ease both;
+}
+
+.hero-image {
+  animation: float 6s ease-in-out infinite;
+}
+
+.nav-links a {
+  animation: fadeInRight 1s 0.15s ease both;
+}
+
+.badge {
+  animation: popIn 0.8s ease both;
+}
+
+.section-title h2 {
+  animation: fadeIn 0.9s ease both;
+}
+
+.feature-card,
+.pizza-card,
+.about-box {
+  animation: fadeInUp 0.8s ease both;
+}
+
+.pizza-card:nth-child(odd) {
+  animation-delay: 0.2s;
+}
+
+.pizza-card:nth-child(even) {
+  animation-delay: 0.35s;
+}
+
+.btn-main {
+  animation: pulse 3s ease-in-out infinite 1.2s;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  box-shadow: 0 12px 25px rgba(255, 107, 0, 0.3);
+}
+
+.btn-main:hover,
+.btn-main:focus {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 18px 30px rgba(255, 107, 0, 0.4);
+  background: #ff7d29;
+}
+
+.btn-main:active {
+  transform: translateY(0) scale(0.99);
+  box-shadow: 0 10px 18px rgba(255, 107, 0, 0.25);
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+.pizza-card h3 {
+  margin: 12px 0 8px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.card-footer span {
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.card-footer a {
+  color: var(--secondary);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.about-section {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.footer {
+  background: #1f1f1f;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .hero-content,
+  .about-section,
+  .menu-grid,
+  .features {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-content,
+  .about-section,
+  .menu-grid,
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 20px 5% 40px;
+  }
+
+  .features,
+  .menu-section,
+  .about-section,
+  .footer {
+    padding: 40px 5%;
+  }
+}
+
+/* تأثير الـ Hover على كروت البيتزا */
+.menu-card, .pizza-card { 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover, .pizza-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* تأثير تفاعلي أسطوري على الأزرار */
+.btn, .btn-primary, .hero-text a, .pizza-card a {
+    transition: background-color 0.3s ease, transform 0.2s ease !important;
+}
+
+.btn:hover, .btn-primary:hover, .hero-text a:hover, .pizza-card a:hover {
+    transform: scale(1.06); /* يكبر الزر بنسبة بسيطة جداً */
+}
+
+.btn:active, .btn-primary:active, .hero-text a:active, .pizza-card a:active {
+    transform: scale(0.95); /* تأثير الضغطة */
+}
+
+/* زر العودة للأعلى */
+html {
+    scroll-behavior: smooth; /* تجعل التنقل في الصفحة ناعماً جداً */
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #ff914d; /* لون برتقالي دافئ متناسق مع موقعك */
+    color: white;
+    padding: 12px 16px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    z-index: 1000; /* لتظل فوق كل العناصر */
+}
+
+.back-to-top:hover {
+    background-color: #e07b3c;
+    transform: scale(1.1);
+}
+
+/* تنسيق زر العودة للأعلى */
+html {
+    scroll-behavior: smooth;
+}
